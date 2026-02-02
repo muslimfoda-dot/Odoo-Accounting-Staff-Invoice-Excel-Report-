@@ -15,10 +15,10 @@ Features:
 - Show untaxed amount, collected amount, and totals
     ''',
     'category': 'Accounting',
-    'author': 'Youssef Abdelazim',
-    'company': 'Youssef Abdelazim',
-    'maintainer': 'Youssef Abdelazim',
-    'website': 'https://www.youssefabdelazim.com',
+    'author': 'muslim foda',
+    'company': 'muslim foda',
+    'maintainer': 'muslim foda',
+    'website': 'https://www.muslimfoda.com',
     'depends': [
         'base',
         'mail',
