@@ -1,0 +1,17 @@
+<odoo>
+    <record id="add_field_in_invoices_accounting_views" model="ir.ui.view">
+        <field name="name"> add staff member</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet/notebook" position="before">
+                <group col="4">
+                    <field name="staff_member"
+                           string="Staff Member"
+                           options="{'no_create': True}"
+                           colspan="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
